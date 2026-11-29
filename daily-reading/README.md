@@ -2,7 +2,7 @@
 
 A short reading room for staying current without losing focus on the build.
 
-**[Latest briefing: November 28, 2026](2026-11-28.md)**
+**[Latest briefing: November 29, 2026](2026-11-29.md)**
 
 ## Current focus
 
@@ -33,6 +33,7 @@ Aim for a five-minute read. Fewer strong items are better than a padded news fee
 
 ## Archive
 
+- [2026-11-29: Transform points and displacements differently](2026-11-29.md)
 - [2026-11-28: Keep the scene fixed and change the goal](2026-11-28.md)
 - [2026-11-27: Report the first try and the retries separately](2026-11-27.md)
 - [2026-11-26: Count the object that stays in the bin](2026-11-26.md)
