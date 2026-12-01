@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Dimensional repeatability:** [2026 quadruped-limb printing study](https://doi.org/10.1017/pds.2026.10545). Use repeated specimens and interface-level measurements to separate repeatability from deviation from nominal. Study tolerances and results are not ARM-01 acceptance limits.
+
 - **Thor mechanics and source model:** [pinned native CAD](https://github.com/AngelLM/Thor/tree/286b081fe6f056d87c379b884781ef77ff6a0159) and [pinned ROS controller](https://github.com/AngelLM/Thor-ROS/blob/e11a56b5aa0d89f0b68a3ea7bd084eab4a050952/ws_thor/src/thor_controller/src/thor_interface.cpp). Follow actual part membership, wrist coupling, belt paths and datum frames. Read our [geometry](../arm-01/docs/thor-geometry.md) and [transmission](../arm-01/docs/thor-transmission-study.md) evidence first; a controller convention is not physical calibration.
 - **Statics and dynamics:** [Modern Robotics 5.2](https://modernrobotics.northwestern.edu/nu-gm-book-resource/5-2-statics-of-open-chains/), an undated primary teaching resource. Use it to understand joint-load calculations before comparing actuator specifications.
 - **Exact actuator data:** [StepperOnline 17HS13-0404S-PG5](https://www.omc-stepperonline.com/nema-17-stepper-motor-bipolar-l-33mm-w-gear-ratio-5-1-planetary-gearbox-17hs13-0404s-pg5) and the other upstream-linked models in [our load study](../arm-01/docs/thor-load-analysis.md). Track drawings, masses, torque-speed test conditions and gearbox limits; keep supplier claims distinct from measured performance.
