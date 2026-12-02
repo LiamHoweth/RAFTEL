@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Keep unsuccessful trials:** [ArmnetBench rollout release](https://arxiv.org/html/2611.03168v2) (November 19, 2026 revision). Keep attempt IDs, observations and outcome labels together, including failures; its SO-101 rates are not ARM-01 results.
+
 - **Dimensional repeatability:** [2026 quadruped-limb printing study](https://doi.org/10.1017/pds.2026.10545). Use repeated specimens and interface-level measurements to separate repeatability from deviation from nominal. Study tolerances and results are not ARM-01 acceptance limits.
 
 - **Thor mechanics and source model:** [pinned native CAD](https://github.com/AngelLM/Thor/tree/286b081fe6f056d87c379b884781ef77ff6a0159) and [pinned ROS controller](https://github.com/AngelLM/Thor-ROS/blob/e11a56b5aa0d89f0b68a3ea7bd084eab4a050952/ws_thor/src/thor_controller/src/thor_interface.cpp). Follow actual part membership, wrist coupling, belt paths and datum frames. Read our [geometry](../arm-01/docs/thor-geometry.md) and [transmission](../arm-01/docs/thor-transmission-study.md) evidence first; a controller convention is not physical calibration.
