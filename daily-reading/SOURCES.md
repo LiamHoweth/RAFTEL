@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Numerical IK seeds:** [Modern Robotics §6.2](https://modernrobotics.northwestern.edu/nu-gm-book-resource/6-2-numerical-inverse-kinematics-part-1-of-2/). Compare previous-solution and fixed-seed runs on an ordered nominal target set, preserving residuals, failures and joint changes separately.
+
 - **Keep unsuccessful trials:** [ArmnetBench rollout release](https://arxiv.org/html/2611.03168v2) (November 19, 2026 revision). Keep attempt IDs, observations and outcome labels together, including failures; its SO-101 rates are not ARM-01 results.
 
 - **Dimensional repeatability:** [2026 quadruped-limb printing study](https://doi.org/10.1017/pds.2026.10545). Use repeated specimens and interface-level measurements to separate repeatability from deviation from nominal. Study tolerances and results are not ARM-01 acceptance limits.
