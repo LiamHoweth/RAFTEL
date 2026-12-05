@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Camera calibration evidence:** [OpenCV calibration guide](https://legacy-docs.opencv.org/4.x/d4/d94/tutorial_camera_calibration.html). Keep image-space reprojection and independently measured held-out bench error separate; a planar fit does not cover raised features.
+
 - **Bounding-box method and tolerance:** [Open CASCADE BRepBndLib](https://occt3d.com/dev/doc/refman/html/class_b_rep_bnd_lib.html). Retain method flags and metric-sensitive pairs; numerical bounds are not measured clearance.
 
 - **Numerical IK seeds:** [Modern Robotics §6.2](https://modernrobotics.northwestern.edu/nu-gm-book-resource/6-2-numerical-inverse-kinematics-part-1-of-2/). Compare previous-solution and fixed-seed runs on an ordered nominal target set, preserving residuals, failures and joint changes separately.
