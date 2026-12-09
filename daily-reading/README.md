@@ -2,7 +2,7 @@
 
 A short reading room for staying current without losing focus on the build.
 
-**[Latest briefing: December 8, 2026](2026-12-08.md)**
+**[Latest briefing: December 9, 2026](2026-12-09.md)**
 
 ## Current focus
 
@@ -33,6 +33,7 @@ Aim for a five-minute read. Fewer strong items are better than a padded news fee
 
 ## Archive
 
+- [2026-12-09: Count how often help is needed, not just how long](2026-12-09.md)
 - [2026-12-08: Measure the estimate and the outcome separately](2026-12-08.md)
 - [2026-12-07: Choose a pose that makes the wrist error visible](2026-12-07.md)
 - [2026-12-06: Recheck the first layer after changing a printhead](2026-12-06.md)
