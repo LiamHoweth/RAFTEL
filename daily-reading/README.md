@@ -2,7 +2,7 @@
 
 A short reading room for staying current without losing focus on the build.
 
-**[Latest briefing: December 11, 2026](2026-12-11.md)**
+**[Latest briefing: December 12, 2026](2026-12-12.md)**
 
 ## Current focus
 
@@ -33,6 +33,7 @@ Aim for a five-minute read. Fewer strong items are better than a padded news fee
 
 ## Archive
 
+- [2026-12-12: Start both recovery tests from the same failure](2026-12-12.md)
 - [2026-12-11: A handoff is not complete until the receiver confirms](2026-12-11.md)
 - [2026-12-10: A solver miss is not a reachability verdict](2026-12-10.md)
 - [2026-12-09: Count how often help is needed, not just how long](2026-12-09.md)
