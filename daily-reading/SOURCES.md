@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Placement versus nearby-object disturbance:** [RoboClutter v1](https://arxiv.org/html/2612.20880v1) (December 13, 2026 preprint). Separate completion from observed disturbance and retain uncertainty when a phase is not observed. Its simulated thresholds are not ARM-01 limits.
+
 - **Camera calibration evidence:** [OpenCV calibration guide](https://legacy-docs.opencv.org/4.x/d4/d94/tutorial_camera_calibration.html). Keep image-space reprojection and independently measured held-out bench error separate; a planar fit does not cover raised features.
 
 - **Bounding-box method and tolerance:** [Open CASCADE BRepBndLib](https://occt3d.com/dev/doc/refman/html/class_b_rep_bnd_lib.html). Retain method flags and metric-sensitive pairs; numerical bounds are not measured clearance.
