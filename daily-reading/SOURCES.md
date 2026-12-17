@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Paired depth-bias checks:** [Wu et al., Bayesian-RUA](https://arxiv.org/html/2612.22791v1) (December 14, 2026 preprint). Compare methods on matching perturbations and separate signed bias from dropout; the simulation values are not ARM-01 limits.
+
 - **Genuinely new pickup positions:** [Shen et al., grasp transfer](https://arxiv.org/html/2612.21161v1) (December 13, 2026 preprint). Separate moved targets at familiar spots from entirely new spots, and isolate a grasp from the preceding approach when interpreting transfer.
 
 - **Placement versus nearby-object disturbance:** [RoboClutter v1](https://arxiv.org/html/2612.20880v1) (December 13, 2026 preprint). Separate completion from observed disturbance and retain uncertainty when a phase is not observed. Its simulated thresholds are not ARM-01 limits.
