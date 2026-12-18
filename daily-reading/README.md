@@ -2,7 +2,7 @@
 
 A short reading room for staying current without losing focus on the build.
 
-**[Latest briefing: December 17, 2026](2026-12-17.md)**
+**[Latest briefing: December 18, 2026](2026-12-18.md)**
 
 ## Current focus
 
@@ -33,6 +33,7 @@ Aim for a five-minute read. Fewer strong items are better than a padded news fee
 
 ## Archive
 
+- [2026-12-18: An empty view is not an empty tray](2026-12-18.md)
 - [2026-12-17: A fresh frame can still be wrong](2026-12-17.md)
 - [2026-12-16: Move the object to a genuinely new spot](2026-12-16.md)
 - [2026-12-15: Count what moved besides the target](2026-12-15.md)

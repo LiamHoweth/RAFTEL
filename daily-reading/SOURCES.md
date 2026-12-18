@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Stopping with incomplete observations:** [Ye et al., RoboRookie](https://arxiv.org/html/2612.26252v1) (December 16, 2026 preprint). Score the stop decision with an evaluator independent of the robot’s view; report target-free and target-present cases separately.
+
 - **Paired depth-bias checks:** [Wu et al., Bayesian-RUA](https://arxiv.org/html/2612.22791v1) (December 14, 2026 preprint). Compare methods on matching perturbations and separate signed bias from dropout; the simulation values are not ARM-01 limits.
 
 - **Genuinely new pickup positions:** [Shen et al., grasp transfer](https://arxiv.org/html/2612.21161v1) (December 13, 2026 preprint). Separate moved targets at familiar spots from entirely new spots, and isolate a grasp from the preceding approach when interpreting transfer.
