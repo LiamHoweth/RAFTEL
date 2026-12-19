@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Contact quality versus placement:** [Wang et al., Sound2Place](https://arxiv.org/abs/2612.18391v1) (December 11, 2026 preprint). Acoustic cues can describe impact and settling; they do not independently establish bin identity.
+
 - **Stopping with incomplete observations:** [Ye et al., RoboRookie](https://arxiv.org/html/2612.26252v1) (December 16, 2026 preprint). Score the stop decision with an evaluator independent of the robot’s view; report target-free and target-present cases separately.
 
 - **Paired depth-bias checks:** [Wu et al., Bayesian-RUA](https://arxiv.org/html/2612.22791v1) (December 14, 2026 preprint). Compare methods on matching perturbations and separate signed bias from dropout; the simulation values are not ARM-01 limits.
