@@ -4,6 +4,8 @@ BenchSort tests the sequence from object observation through pick, transport and
 
 The runnable experiment uses synthetic or supplied object coordinates and a mock arm. Its positions are in metres in the logical `arm_base` frame. The workspace envelope, clearance waypoint and payload screens evaluate the logical task. Nominal Thor FK, IK and study trajectories run separately.
 
+[Physical print log](hardware/print-log.md) | [Hardware checklist](hardware/bom.md) | [Project handoff](../nextSteps.md)
+
 ## Run the demo
 
 Install the package using the [quick start](../README.md#quick-start). Activate the environment or use the full path to its executables. Run the following examples from `arm-01`, choosing fresh paths for JSON reports and SVGs.
