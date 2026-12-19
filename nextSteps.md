@@ -16,6 +16,19 @@ availability and delivered hardware before resuming. [Mac setup](docs/mac-setup.
 covers the software workflow. Local Windows slicer projects and quote files
 are outside Git.
 
+Published for review in [draft PR #24](https://github.com/LiamHoweth/RAFTEL/pull/24).
+The branch is available on GitHub pending merge. All 30 queue entries
+matched the slicer receipt by filename, quantity and PLA estimate.
+All 44 added relative link occurrences and anchors resolved locally.
+
+On December 19, Windows Python 3.14.6 passed the locked editable install
+and portable verifier (2,249 tests, Ruff lint and formatting, compilation,
+LF checks, engineering analysis and offline wheel checks). The installed
+CLI sorted 10 of 10 mock objects with seed 42. The failure fixture returned
+exit 1 with one sorted, two skipped and one failed as expected. Run evidence
+is local under `.work/verification/run-rcy_rsi5`. No native CAD, Mac,
+printer or hardware validation was performed in this update.
+
 ### Software baseline
 
 PR #21 added a repeatable logical demo with explicit scenes, JSON and an SVG
