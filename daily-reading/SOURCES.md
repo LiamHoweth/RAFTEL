@@ -4,6 +4,8 @@ Prioritize the next decision in [nextSteps.md](../nextSteps.md). The current bas
 
 ## Useful now
 
+- **Exception routing:** [Amazon FAR, Scan Anything 1.0](https://far.amazon/blog/far-1-manipulation/#scan-anything-10-pushing-toward-deployable-capabilities) (December 16, 2026 company research report). A separate tote keeps difficult items moving out of the work area; verified exception routing is not intended-bin completion.
+
 - **Loaded-path geometry:** [Ma et al., WorldRUA](https://arxiv.org/html/2612.29099v1) (December 17, 2026 preprint). Include the carried object and its attachment pose when checking a modeled transfer; missing geometry is not clearance.
 
 - **Contact quality versus placement:** [Wang et al., Sound2Place](https://arxiv.org/abs/2612.18391v1) (December 11, 2026 preprint). Acoustic cues can describe impact and settling; they do not independently establish bin identity.

@@ -2,7 +2,7 @@
 
 A short reading room for staying current without losing focus on the build.
 
-**[Latest briefing: December 20, 2026](2026-12-20.md)**
+**[Latest briefing: December 21, 2026](2026-12-21.md)**
 
 ## Current focus
 
@@ -33,6 +33,7 @@ Aim for a five-minute read. Fewer strong items are better than a padded news fee
 
 ## Archive
 
+- [2026-12-21: An exception route is not a completed sort](2026-12-21.md)
 - [2026-12-20: Check the shape the gripper is carrying](2026-12-20.md)
 - [2026-12-19: A quiet landing is not proof of the right bin](2026-12-19.md)
 - [2026-12-18: An empty view is not an empty tray](2026-12-18.md)
