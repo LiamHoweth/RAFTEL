@@ -4,7 +4,7 @@
 
 RAFTEL is building toward affordable household manipulation, starting with ARM-01 BenchSort. Run the sorting experiment on a laptop, inspect the mechanical studies, and follow what has to work before the arm moves on a bench.
 
-[Run BenchSort](#quick-start) · [Explore the CAD study](#from-cad-to-the-bench) · [Track the research](docs/roadmap.md) · [Contribute](CONTRIBUTING.md)
+[Run BenchSort](#quick-start) · [Explore the CAD study](#from-cad-to-the-bench) · [Physical build log](#physical-build-log) · [Track the research](docs/roadmap.md) · [Contribute](CONTRIBUTING.md)
 
 ## ARM-01 BenchSort
 
@@ -45,6 +45,8 @@ The first build question is small enough to fit in your hand. How does a 0.1 mm 
 This render uses the three locally generated study meshes. Physical fit testing is pending. The [coupon study](arm-01/docs/thor-fit-coupon-drafts.md) records the dimensions, digital checks, and source attribution.
 
 ### Physical build log
+
+Liam reported **18 of 65 pieces printed** on November 25, 2026. The Kobra 3 Max was reported down two days later. The [print log](arm-01/hardware/print-log.md) lists every completed part, remaining project and geometry hold. See the [hardware checklist](arm-01/hardware/bom.md) for orders and unresolved fit questions, and the [handoff](nextSteps.md#prototype-print-queue) for printer settings and replacement options.
 
 First photo milestones are the bench overview with a scale reference, the removable mount from above and below, and a gripper close-up. Captions will identify the revision, what changed, and what was measured. [Fabrication and measurement plan](arm-01/hardware/fabrication.md)
 

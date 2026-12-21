@@ -2,13 +2,36 @@
 
 - **Project** ARM-01 BenchSort
 - **Current phase** Reproducible BenchSort and nominal kinematics
-- **Last updated** 2026-11-21
-- **Delivery branch** `codex/raftel-research-reproducibility`
-- **Publication and merge record** [PR #21](https://github.com/LiamHoweth/RAFTEL/pull/21)
+- **Last updated** 2026-12-19
+- **Delivery branch** `codex/arm01-print-handoff`
+- **Earlier research release** [PR #21](https://github.com/LiamHoweth/RAFTEL/pull/21)
 
 ## Current handoff
 
-The branch adds a repeatable logical demo with explicit scenes, JSON and an SVG
+Start with the [print log](arm-01/hardware/print-log.md) and [parts checklist](arm-01/hardware/bom.md).
+The December documentation update reconciles 18 completed, 45 queued and
+two held pieces against all 46 CAD assets. No newer physical count or
+delivery confirmation was available. Check the test retainer, printer
+availability and delivered hardware before resuming. [Mac setup](docs/mac-setup.md)
+covers the software workflow. Local Windows slicer projects and quote files
+are outside Git.
+
+Published for review in [draft PR #24](https://github.com/LiamHoweth/RAFTEL/pull/24).
+The branch is available on GitHub pending merge. All 30 queue entries
+matched the slicer receipt by filename, quantity and PLA estimate.
+All 44 added relative link occurrences and anchors resolved locally.
+
+On December 19, Windows Python 3.14.6 passed the locked editable install
+and portable verifier (2,249 tests, Ruff lint and formatting, compilation,
+LF checks, engineering analysis and offline wheel checks). The installed
+CLI sorted 10 of 10 mock objects with seed 42. The failure fixture returned
+exit 1 with one sorted, two skipped and one failed as expected. Run evidence
+is local under `.work/verification/run-rcy_rsi5`. No native CAD, Mac,
+printer or hardware validation was performed in this update.
+
+### Software baseline
+
+PR #21 added a repeatable logical demo with explicit scenes, JSON and an SVG
 projection, plus independent scoring of mock placements against logical bins.
 The separate learning experiment fits a classifier to planner decisions on
 synthetic examples and scores held-out layouts. Read the [technical audit](docs/research-repository-audit.md)
@@ -24,6 +47,147 @@ matrix. Local evidence is under `.work/verification` and
 The root README now includes a render of the three locally generated mount-fit
 coupon meshes and a build-log section for Liam's own physical photos. The
 figure shows draft digital geometry. Measured fit remains a future gate.
+[PR #22](https://github.com/LiamHoweth/RAFTEL/pull/22) merged the README work.
+
+### Prototype print queue
+
+Liam reports approximately three failed attempts at the four-part plate, with
+zero usable parts. The Thor build has 18 of 65 printed pieces. Next is one
+Art3Pulley on its own, sliced at 2h 23m and 44.50 g of PLA. The failed
+plate receipt is `.work/ten-hour-plate-2026-11-24/receipt.json`.
+The original Kobra project is stored locally under
+`Desktop/RAFTEL Prints/Remaining - Kobra 3 Max PLA 0.4`.
+
+Anycubic Slicer Next 2.0.0.3 exported and sliced 37 native projects for 52 of
+the 54 pieces after Art1Bot, including one conditional CommonBearingFix. The
+projects pin Kobra 3 Max / 0.4 mm / PLA / Textured PEI, 0.20 mm layers, four
+walls, five top/bottom layers, 40% gyroid, 60 C bed, 220/210 C nozzle, a 20 mm/s
+first layer, 75 mm/s outer walls, an 8 mm outer brim and automatic build-plate
+tree supports. Native package readback verifies settings, quantities, source
+mesh indexing and placement, mesh repair counters, and G-code checksums. The
+Art1Top sample retained the settings through a native reopen/export. The
+[Thor designer's printing notes](https://hackaday.io/project/12989/instructions)
+recommend a slower outer wall for fit features. The two Art23Optodisks use
+the independently checked pinned upstream STL. Art1Body and Art4TransmissionColumn
+remain held by the existing geometry checks. Known PLA bed-temperature and
+timelapse notices were retained. Physical fit and strength still need inspection.
+
+Estimated filament remaining is 1597.51 g, including 1141.95 g for the
+remaining preset projects and
+455.56 g from older draft estimates for the two held pieces. The per-plate
+receipt is `.work/print-projects-2026-11-22/receipt.json`.
+
+Liam reported the Kobra 3 Max is down on November 27. The replacement candidate
+is the [QIDI Q2 Standard](https://us.qidi3d.com/products/qidi-q2), listed in
+stock in the U.S. at $449 versus $499 on November 27. QIDI lists a 270 × 270 ×
+256 mm build volume, a 65 °C active chamber, and PLA, PETG and ABS support.
+The [sale](https://us.qidi3d.com/pages/black-friday-sale) was advertised through December
+6. The listing allows up to two weeks for dispatch after processing. The
+replacement decision is open.
+
+A one-part-at-a-time screen checked 45 remaining queued pieces, including
+the optional retainer, plus the two held CAD envelopes, against the
+[QIDI Studio 0.4 mm profile](https://github.com/QIDITECH/QIDIStudio/blob/21d47457919212b8af3f97705716c261b97be559/resources/profiles/Q%20Series/machine/Qidi%20Q2%200.4%20nozzle.json).
+The largest footprint is an Art2SideCover at about 249 × 249 mm with a 45°
+bed rotation and an 8 mm brim. If the Q2 is selected, re-slice the Art3Pulley
+first with its Q2 profile. Recheck supports and plate layouts in QIDI Studio.
+The screen used geometry and the profile's bed keepout. Q2 slicing and
+physical checks are pending.
+
+### Hardware sourcing review
+
+Liam confirmed one Arduino Mega 2560 Rev3 on hand on November 22. The
+[running parts checklist](arm-01/hardware/bom.md#running-parts-checklist)
+records available and remaining items. On November 24 Liam reported that
+the nuts, screws, and inserts are on hand and that he bought the gripper servo.
+The servo model and arrival are unconfirmed. Check the horn and spline at
+delivery. The final controller choice is open.
+
+Liam confirmed on November 24 that he has yet to buy the ARM-01 webcam.
+The [workstation plan](arm-01/docs/workstation.md#camera-and-calibration)
+calls for a fixed overhead view of the pickup area and three bins. Use the
+bench measurements, camera field of view and arm clearance to set the mount
+height and position.
+
+Liam confirmed ordering all seven StepperOnline motors on November 22: one
+17HS15-0404S, three 17HS13-0404S-PG5, and three 17HS13-0404S1. Final
+warehouse selection and delivery dates are unconfirmed. The earlier cart
+showed a U.S. pre-order for the PG5s and the supplier listed stock in China.
+
+The [parts checklist](arm-01/hardware/bom.md#ordered-awaiting-delivery)
+records the November 22 NZ Miniature Bearings order for one 16014-ZZ,
+eleven 625-ZZ, two flanged MF84-ZZ and forty loose 6 mm steel balls.
+Liam requested dispatch confirmation. Delivery remains unverified. Bearing types and counts
+match the pinned CAD, and the loose ball count follows the upstream BOM.
+
+The RobotDigg stock variants for the belts and pulleys are linked in the
+[parts checklist](arm-01/hardware/bom.md#drive-and-mechanical-parts).
+On November 22 the listed subtotal was USD 14.20 for the two closed belts,
+one 5 m roll, two 40-tooth pulleys and three 20-tooth pulleys, including
+the elbow blank. Supplier drawings establish different envelopes from the
+pinned CAD. The 20-tooth stock pulley is 17.5 mm long versus 14.6 mm in CAD.
+The 40-tooth stock pulley has a 30 mm flange, 20 mm hub and 18.5 mm length
+versus 28, 18 and 17 mm in CAD. The [Maker Store USA candidate](https://makerstore.cc/product/belt-gt2-6w-5-tp40/)
+matches the 40-tooth flange, bore and length. Its hub and set-screw dimensions
+remain unconfirmed. The pinned elbow bore step is 6 mm for 7.5 mm from the
+motor face and 5 mm for the remaining 7.1 mm. See the checklist for
+supplier drawings. Pulley purchase review remains open.
+
+The published Thor supplier shortcuts did not resolve to verifiable product
+listings. No stock source was verified for all five CAD-matching pulleys.
+RobotDigg advertises custom machining and has not quoted this quantity.
+Local quote references are in `.work/pulley-quote/RAFTEL-Thor-pulley-quote-refs.zip`.
+Three pinned solids were exported with FreeCAD 1.1.4 and round-tripped as
+valid single solids. Nominal envelopes and cylindrical bore spans matched,
+and calculated volumes agreed within 0.006 percent. Supplier tolerances,
+screw threads and physical fit remain open.
+
+The earlier split purchase plan used the RobotDigg belt listings and an
+[Ondrives.US request for quote](https://www.ondrivesus.com/rfq) for all five
+pulleys. Use the ordered Amazon belt listings for any pulley quote now. The interfaces agree nominally on 2 mm pitch and 6 mm
+belt width. The 208 mm wrist loops have 104 teeth, and the 20:40 wrist pairs
+provide 2:1 reduction. StepperOnline lists 5 mm shafts for 17HS13-0404S1
+and 6 mm for 17HS13-0404S-PG5, matching the nominal motor-side bores.
+The custom supplier must confirm the specific belt tooth profile, dimensions,
+fits and five-piece availability. Price, lead time and physical fit remain open.
+
+On November 24 the [checklist](arm-01/hardware/bom.md#drive-and-mechanical-parts)
+added off-the-shelf Amazon listings for both belt types, M3 hardware and 8 x
+1 mm magnets. The uxcell 40T listing matches the 28 mm flange, 17 mm length,
+5 mm bore, 6 mm belt size and M4 screw size. Hub diameter and set-screw locations
+remain unconfirmed. The reviewed stock 20T listings did not establish the
+14.6 mm CAD envelope or the stepped elbow bore. Prioritize stock purchasing and
+hold the custom pulley quote while compatible stock options are evaluated.
+Liam confirmed the [Amazon order](arm-01/hardware/bom.md#amazon-belts-and-magnets)
+on November 24. The order included two five-packs of
+208 mm closed GT2 belts, one 5 m open GT2 roll, and one 50-pack of 8 x 1 mm
+magnets. Estimated delivery is November 27 for the closed belts,
+November 29 to December 1 for the magnets, and December 4 to 7 for the open
+belt. Receipt of the parts is pending.
+The next open mechanical items are the six smooth shafts, five pulleys,
+and two wrist shaft collars. On November 24 the six shaft sizes were
+confirmed in the pinned mounted CAD and the
+[mechanical shortlist](arm-01/hardware/bom.md#other-mechanical-parts) was
+updated. Amazon lists nominal 4 x 14 mm and 5 x 32 mm solid dowels and a
+5 x 150 mm two-pack for cutting the four 5 mm shaft lengths. MISUMI lists
+a factory length option, including 14.5 mm with LKC. The Art56 wrist
+collar is 5 mm bore, 10 mm outside diameter and 5 mm wide. The Amazon
+uxcell collar shares those outside dimensions with a 5.05 mm bore.
+The Amazon 40T uxcell and 20T WINSINN wrist pulleys are unpowered fit-check
+candidates. The WINSINN pulley is 1.4 mm longer than the CAD part and the
+uxcell hub and screw locations still need verification. No stock stepped
+elbow match was found. All shaft, collar, and pulley purchase statuses
+remain open.
+
+On November 22, the [Thor website BOM](http://thor.angel-lm.com/documentation/bom/)
+was checked against the pinned mounted inventory. The published M3, M4 and M5
+screw and nut counts agree with the inventory. The published list calls for an
+additional optical endstop and 40 mm fan compared with the mounted CAD. It also
+calls for two M2×10 screws and four M2 nuts, while the CAD shows two M2 nuts and
+no M2×10 screws. The elbow's 20-tooth pulley uses a stepped 6 mm / 5 mm bore.
+The exact pulley, M3×46 fasteners, controller revision, power distribution and
+independent stop, and removable bench attachment and gravity restraint remain
+purchase-review items. The BOM check did not change purchasing status.
 
 ### Next actions for Liam
 
@@ -402,7 +566,10 @@ Record the actual elapsed time, agents/ownership, implemented versus investigate
 - Actual material/profile, printed mass/COM/stiffness/creep, fastener/fit tolerances, positive commands, joint stops, collision clearance, parallel-jaw behavior, mount and independent stop/gravity restraint require further evidence.
 - Native CAD, analytical poses and logical sorting are not physical robot performance or a demonstrated90% sorting rate.
 
-## Hardware and Purchasing Status
+## Hardware and Purchasing Status (November 11 archive)
+
+See the [current checklist](arm-01/hardware/bom.md) for subsequent orders.
+
 No hardware was purchased, assembled, energized or physically tested. Liam confirmed PLA, PETG and ABS print availability. The candidate BOM and supplier prices remain research; the complete delivered Thor build cost and structural material selection are open. Printer ownership/model is confirmed by Liam as Kobra 3 Max; published nominal volume is recorded. Actual printer/nozzle/material profiles and remaining computer/tool/camera inventory still need detail.
 
 ## Validation Results
